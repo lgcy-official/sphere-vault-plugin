@@ -49,6 +49,14 @@ Then complete the OAuth sign-in when prompted.
 
 https://getsphere.xyz
 
+## Privacy Policy
+
+https://getsphere.xyz/consumer/privacy-policy
+
+## Terms of Service
+
+https://getsphere.xyz/consumer/terms-of-service
+
 ## Support
 
 contact@getsphere.xyz
